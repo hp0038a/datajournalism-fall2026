@@ -1,3 +1,4 @@
+[assignment6.py](https://github.com/user-attachments/files/35960414/assignment6.py)
 # Assignment 6: Automating charts with Codex and Datawrapper
 **Hannah Pietropaolo**
 
