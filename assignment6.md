@@ -61,3 +61,6 @@ The script reads the supplied CSV and processes Housing, Education and Business 
 The script sends the calculated data and chart settings to the Datawrapper API, creates and publishes each chart, and prints the public URLs. The API key is entered at runtime in Terminal and is not saved in the script or another file.
 
 The charts use consistent horizontal bar-chart formatting, readable labels and a zero-based value axis. Each chart includes a headline, description, byline, D.C. Council source credit and a note explaining that categories can overlap.
+
+## AI Disclosure
+I used Codex to write and edit portions of this assignment.
