@@ -36,9 +36,9 @@ An analysis of D.C. Open Data found that approximately 1% of drinking water samp
 - Open Data D.C.: Lead in Drinking Water dataset
   - The dataset includes sampling records, facility information, collection dates, analytical lead results, ward classifications, and property classifications from 2018 through 2026
 #### Additional sources for reporting: 
-- D.C. Department of Energy and Environment (DOEE)
+- (D.C. Department of Energy and Environment)[https://doee.dc.gov/] (DOEE)
   - Information about lead testing requirements, facility notifications, and remediation procedures 
-- D.C. Department of Health
+- (D.C. Department of Health)[https://dchealth.dc.gov/]
   - Information about lead exposure and its potential public health consequences
 - Facility owners and administrators
   - Firsthand accounts of testing, elevated results, remediation
