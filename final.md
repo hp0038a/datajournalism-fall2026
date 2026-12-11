@@ -56,3 +56,6 @@ It would also be a good next step to interview owners and administrators of faci
 Speaking with property owners in Wards 8 and 4 would be particularly useful in understanding whether they experienced similar issues, how they handled elevated results and whether they believe the District's testing and remediation procedures have been effective.
 
 The final reported story would begin by outlining the most significant findings from the dataset, including the concentration of elevated results in Wards 8 and 4, before going on to examine differences between property classifications and changes in elevated detections over time, and hearing from the people who were affected by these findings. The article would conclude by examining the District’s testing and remediation procedures and what additional steps officials could take next to better address concerns regarding lead in drinking water. Two accompanying data visualizations would help readers understand the geographic distribution of elevated results across the eight D.C. wards and how the percentage of elevated samples differs between residential and non-residential properties. 
+
+### AI Disclosure
+We did not use AI on this assignment.
