@@ -11,30 +11,7 @@
 
 ## Final flowchart
 
-```mermaid
-flowchart TD
-    A["Run assignment6.py with uv"] --> B["Request Datawrapper API key in Terminal"]
-    B --> C["Read bill_categories_sample.csv from the script folder"]
-    C --> D["Read bill records, category flags and legislative statuses"]
-    D --> E["Set the five required statuses in the required order"]
-    E --> F["Repeat for Housing, Education and Business"]
-    F --> G["Select the current category column"]
-    G --> H["Keep records where that category is true"]
-    H --> I["Exclude bills with Withdrawn status"]
-    I --> J["Group remaining bills by legislative status"]
-    J --> K["Count the bills in each status"]
-    K --> L["Include missing required statuses with a count of zero"]
-    L --> M["Arrange counts in the required status order"]
-    M --> N["Prepare chart data and design settings"]
-    N --> O["Send data and chart settings to Datawrapper API"]
-    O --> P["Create and publish the category chart"]
-    P --> Q{"More categories remaining?"}
-    Q -->|Yes| F
-    Q -->|No| R["Print the three public chart URLs and counts"]
-    R --> S["End"]
-    B -.-> T["API key is used for authentication and is not saved"]
-    T -.-> O
-```
+
 
 ## Independent count checks
 
