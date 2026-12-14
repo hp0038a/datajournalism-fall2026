@@ -10,7 +10,7 @@
 - **Business:** https://datawrapper.de/_/ltfxN/
 
 ## Final flowchart
-
+<img width="4284" height="5712" alt="IMG_2170 3" src="https://github.com/user-attachments/assets/121c3c1a-f3f2-4a05-ba82-06eea1cd9630" />
 
 
 ## Independent count checks
